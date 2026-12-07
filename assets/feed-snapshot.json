@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T07:44:43.242Z",
+  "updatedAt": "2026-12-07T08:27:52.491Z",
   "items": [
+    {
+      "id": "sammy-slot-92lv63",
+      "sourceId": "sammy-slot",
+      "title": "スマスロ 北斗の拳 激闘",
+      "type": "slot",
+      "maker": "サミー",
+      "date": "2027-03",
+      "dateLabel": "2027年3月",
+      "dateKind": "release",
+      "url": "https://www.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_gekitoh/",
+      "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachislot/"
+    },
     {
       "id": "sammy-slot-1vhdbc0",
       "sourceId": "sammy-slot",
@@ -24,6 +36,42 @@
       "dateKind": "release",
       "url": "https://www.sammy.co.jp/japanese/product/pachinko/e_shu_va_129/",
       "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachinko/"
+    },
+    {
+      "id": "heiwa-pachinko-14icpzj",
+      "sourceId": "heiwa-pachinko",
+      "title": "e８６―エイティシックス― Lightver.(129)",
+      "type": "pachinko",
+      "maker": "アムテックス",
+      "date": "2027-02",
+      "dateLabel": "2027年2月",
+      "dateKind": "release",
+      "url": "https://www.heiwanet.co.jp/products/pachinko/es1a/",
+      "sourceUrl": "https://www.heiwanet.co.jp/products/pachinko/"
+    },
+    {
+      "id": "heiwa-pachinko-ucav64",
+      "sourceId": "heiwa-pachinko",
+      "title": "eルパン三世VSキャッツ・アイ 99ver.",
+      "type": "pachinko",
+      "maker": "アムテックス",
+      "date": "2027-02",
+      "dateLabel": "2027年2月",
+      "dateKind": "release",
+      "url": "https://www.heiwanet.co.jp/products/pachinko/elvca/",
+      "sourceUrl": "https://www.heiwanet.co.jp/products/pachinko/"
+    },
+    {
+      "id": "heiwa-pachinko-6ze7or",
+      "sourceId": "heiwa-pachinko",
+      "title": "ＰＨザ・トキオＺＥＲＯ",
+      "type": "pachinko",
+      "maker": "アムテックス",
+      "date": "2027-02",
+      "dateLabel": "2027年2月",
+      "dateKind": "release",
+      "url": "https://www.heiwanet.co.jp/products/pachinko/tk6/",
+      "sourceUrl": "https://www.heiwanet.co.jp/products/pachinko/"
     },
     {
       "id": "sammy-pachinko-x1r8ib",
@@ -254,18 +302,6 @@
       "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachislot/"
     },
     {
-      "id": "sammy-slot-14cgqcw",
-      "sourceId": "sammy-slot",
-      "title": "スマスロ 攻殻機動隊",
-      "type": "slot",
-      "maker": "サミー",
-      "date": "2026-02",
-      "dateLabel": "2026年2月",
-      "dateKind": "release",
-      "url": "https://www.sammy.co.jp/japanese/product/pachislot/sp_ko_kid/",
-      "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachislot/"
-    },
-    {
       "id": "kitadenshi-slot-2ht0nf",
       "sourceId": "kitadenshi-slot",
       "title": "アニマルスロット ドッチ",
@@ -320,35 +356,35 @@
       "name": "サミー（パチンコ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-06T07:44:43.242Z"
+      "checkedAt": "2026-12-07T08:27:52.491Z"
     },
     {
       "id": "sammy-slot",
       "name": "サミー（パチスロ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-06T07:44:43.242Z"
+      "checkedAt": "2026-12-07T08:27:52.491Z"
     },
     {
       "id": "heiwa-pachinko",
       "name": "平和（パチンコ）",
       "url": "https://www.heiwanet.co.jp/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-06T07:44:43.242Z"
+      "checkedAt": "2026-12-07T08:27:52.491Z"
     },
     {
       "id": "heiwa-slot",
       "name": "平和（パチスロ）",
       "url": "https://www.heiwanet.co.jp/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-06T07:44:43.242Z"
+      "checkedAt": "2026-12-07T08:27:52.491Z"
     },
     {
       "id": "kitadenshi-slot",
       "name": "北電子（パチスロ）",
       "url": "https://www.kitadenshi.co.jp/hallnews/slot/",
       "ok": true,
-      "checkedAt": "2026-12-06T07:44:43.242Z"
+      "checkedAt": "2026-12-07T08:27:52.491Z"
     }
   ],
   "stale": false
