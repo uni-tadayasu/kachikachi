@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-07T08:27:52.491Z",
+  "updatedAt": "2026-12-08T10:59:34.785Z",
   "items": [
+    {
+      "id": "sammy-pachinko-u2cd0y",
+      "sourceId": "sammy-pachinko",
+      "title": "e 東京リベンジャーズ NEXT START 99ver.",
+      "type": "pachinko",
+      "maker": "銀座",
+      "date": "2027-03",
+      "dateLabel": "2027年3月",
+      "dateKind": "release",
+      "url": "https://www.sammy.co.jp/japanese/product/pachinko/e_tok_re_ns99/",
+      "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachinko/"
+    },
     {
       "id": "sammy-slot-92lv63",
       "sourceId": "sammy-slot",
@@ -242,18 +254,6 @@
       "sourceUrl": "https://www.kitadenshi.co.jp/hallnews/slot/"
     },
     {
-      "id": "sammy-pachinko-1vhql0e",
-      "sourceId": "sammy-pachinko",
-      "title": "e 化物語 鬼99ver.",
-      "type": "pachinko",
-      "maker": "銀座",
-      "date": "2026-06",
-      "dateLabel": "2026年6月",
-      "dateKind": "release",
-      "url": "https://www.sammy.co.jp/japanese/product/pachinko/e_bak_mo_99/",
-      "sourceUrl": "https://www.sammy.co.jp/japanese/products/pachinko/"
-    },
-    {
       "id": "kitadenshi-slot-51q5yy",
       "sourceId": "kitadenshi-slot",
       "title": "ローティス",
@@ -356,35 +356,35 @@
       "name": "サミー（パチンコ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-07T08:27:52.491Z"
+      "checkedAt": "2026-12-08T10:59:34.785Z"
     },
     {
       "id": "sammy-slot",
       "name": "サミー（パチスロ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-07T08:27:52.491Z"
+      "checkedAt": "2026-12-08T10:59:34.785Z"
     },
     {
       "id": "heiwa-pachinko",
       "name": "平和（パチンコ）",
       "url": "https://www.heiwanet.co.jp/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-07T08:27:52.491Z"
+      "checkedAt": "2026-12-08T10:59:34.785Z"
     },
     {
       "id": "heiwa-slot",
       "name": "平和（パチスロ）",
       "url": "https://www.heiwanet.co.jp/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-07T08:27:52.491Z"
+      "checkedAt": "2026-12-08T10:59:34.785Z"
     },
     {
       "id": "kitadenshi-slot",
       "name": "北電子（パチスロ）",
       "url": "https://www.kitadenshi.co.jp/hallnews/slot/",
       "ok": true,
-      "checkedAt": "2026-12-07T08:27:52.491Z"
+      "checkedAt": "2026-12-08T10:59:34.785Z"
     }
   ],
   "stale": false
