@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:59:34.785Z",
+  "updatedAt": "2026-12-09T11:37:30.295Z",
   "items": [
     {
       "id": "sammy-pachinko-u2cd0y",
@@ -356,35 +356,35 @@
       "name": "サミー（パチンコ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-08T10:59:34.785Z"
+      "checkedAt": "2026-12-09T11:37:30.295Z"
     },
     {
       "id": "sammy-slot",
       "name": "サミー（パチスロ）",
       "url": "https://www.sammy.co.jp/japanese/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-08T10:59:34.785Z"
+      "checkedAt": "2026-12-09T11:37:30.295Z"
     },
     {
       "id": "heiwa-pachinko",
       "name": "平和（パチンコ）",
       "url": "https://www.heiwanet.co.jp/products/pachinko/",
       "ok": true,
-      "checkedAt": "2026-12-08T10:59:34.785Z"
+      "checkedAt": "2026-12-09T11:37:30.295Z"
     },
     {
       "id": "heiwa-slot",
       "name": "平和（パチスロ）",
       "url": "https://www.heiwanet.co.jp/products/pachislot/",
       "ok": true,
-      "checkedAt": "2026-12-08T10:59:34.785Z"
+      "checkedAt": "2026-12-09T11:37:30.295Z"
     },
     {
       "id": "kitadenshi-slot",
       "name": "北電子（パチスロ）",
       "url": "https://www.kitadenshi.co.jp/hallnews/slot/",
       "ok": true,
-      "checkedAt": "2026-12-08T10:59:34.785Z"
+      "checkedAt": "2026-12-09T11:37:30.295Z"
     }
   ],
   "stale": false
